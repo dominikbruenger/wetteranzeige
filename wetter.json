@@ -1,15 +1,15 @@
 {
   "current": {
-    "temperature": 6.9,
-    "weathercode": 3
+    "temperature": 6.4,
+    "weathercode": 2
   },
   "days": [
     {
       "temperature": 8.1,
-      "weathercode": 61
+      "weathercode": 80
     },
     {
-      "temperature": 10.0,
+      "temperature": 9.5,
       "weathercode": 80
     },
     {
